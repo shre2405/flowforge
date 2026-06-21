@@ -1,0 +1,32 @@
+# Build directories
+build/
+build-debug/
+build-release/
+
+# Executables
+*.exe
+
+# Object files
+*.obj
+*.o
+
+# Static libraries
+*.a
+*.lib
+
+# Logs
+*.log
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+
+# Ninja
+.ninja_deps
+.ninja_log
+
+# Testing artifacts
+Testing/
+
+# Temporary reports
+cli_report.json
