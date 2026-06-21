@@ -1,0 +1,24 @@
+# ninja log v6
+134	14848	8037785207022823	CMakeFiles/flowforge_lib.dir/src/RuleValidator.cpp.obj	d455b85c39ae0226
+93	17491	8037785206623639	CMakeFiles/flowforge_lib.dir/src/FlowPlanner.cpp.obj	5c0f81d9df3ed8e9
+192	21936	8037785207611613	CMakeFiles/flowforge_tests.dir/tests/test_flowforge.cpp.obj	4d89aa8c15407548
+92	4882	8037772712442227	CMakeFiles/flowforge_lib.dir/src/Json.cpp.obj	d6d2c4179e408abe
+26057	26620	8037785466261344	libflowforge_lib.a	45e9f5c742a6150d
+172	14447	8037785207406985	CMakeFiles/flowforge.dir/src/main.cpp.obj	3e841aac2e94f65
+80	24854	8037785206484710	CMakeFiles/flowforge_lib.dir/src/ProfileLoader.cpp.obj	857d187097714479
+108	26055	8037785206771913	CMakeFiles/flowforge_lib.dir/src/SimulationEngine.cpp.obj	387718c87a09b11d
+152	17473	8037785207220513	CMakeFiles/flowforge_lib.dir/src/JsonReportWriter.cpp.obj	6a91af992a0c0466
+122	24595	8037785206902231	CMakeFiles/flowforge_lib.dir/src/MetricsCollector.cpp.obj	b5d1cdce4a8fb1ad
+26621	27013	8037785471898655	flowforge.exe	961c8112f4e00878
+26648	27018	8037785472164876	flowforge_tests.exe	cc903623878b9350
+219	9677	8037795907588232	CMakeFiles/flowforge.dir/src/main.cpp.obj	3e841aac2e94f65
+191	10091	8037795907286484	CMakeFiles/flowforge_lib.dir/src/RuleValidator.cpp.obj	d455b85c39ae0226
+203	11247	8037795907418487	CMakeFiles/flowforge_lib.dir/src/JsonReportWriter.cpp.obj	6a91af992a0c0466
+152	12168	8037795906909732	CMakeFiles/flowforge_lib.dir/src/FlowPlanner.cpp.obj	5c0f81d9df3ed8e9
+237	14320	8037795907756106	CMakeFiles/flowforge_tests.dir/tests/test_flowforge.cpp.obj	4d89aa8c15407548
+177	15509	8037795907169421	CMakeFiles/flowforge_lib.dir/src/MetricsCollector.cpp.obj	b5d1cdce4a8fb1ad
+138	15896	8037795906756813	CMakeFiles/flowforge_lib.dir/src/ProfileLoader.cpp.obj	857d187097714479
+164	16502	8037795907042802	CMakeFiles/flowforge_lib.dir/src/SimulationEngine.cpp.obj	387718c87a09b11d
+16502	16861	8037796070409570	libflowforge_lib.a	45e9f5c742a6150d
+16861	17258	8037796074006576	flowforge.exe	961c8112f4e00878
+16878	17259	8037796074159737	flowforge_tests.exe	cc903623878b9350

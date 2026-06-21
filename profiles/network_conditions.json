@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.0",
+  "base_latency_ms": 28,
+  "jitter_ms": 9,
+  "packet_loss_rate": 0.01,
+  "bandwidth_mbps": 100,
+  "retransmission_timeout_ms": 100,
+  "links": [
+    {
+      "id": "branch-a-to-dc1",
+      "from_site": "branch-a",
+      "to_site": "dc-1",
+      "bandwidth_mbps": 60,
+      "latency_ms": 28,
+      "jitter_ms": 8,
+      "loss_rate": 0.01,
+      "queue_depth_packets": 256,
+      "queue_depth_bytes": 524288
+    },
+    {
+      "id": "dc1-to-branch-a",
+      "from_site": "dc-1",
+      "to_site": "branch-a",
+      "bandwidth_mbps": 60,
+      "latency_ms": 29,
+      "jitter_ms": 8,
+      "loss_rate": 0.01,
+      "queue_depth_packets": 256,
+      "queue_depth_bytes": 524288
+    },
+    {
+      "id": "branch-a-to-dc2",
+      "from_site": "branch-a",
+      "to_site": "dc-2",
+      "bandwidth_mbps": 25,
+      "latency_ms": 42,
+      "jitter_ms": 12,
+      "loss_rate": 0.02,
+      "queue_depth_packets": 96,
+      "queue_depth_bytes": 262144
+    },
+    {
+      "id": "dc2-to-branch-a",
+      "from_site": "dc-2",
+      "to_site": "branch-a",
+      "bandwidth_mbps": 25,
+      "latency_ms": 42,
+      "jitter_ms": 12,
+      "loss_rate": 0.02,
+      "queue_depth_packets": 96,
+      "queue_depth_bytes": 262144
+    },
+    {
+      "id": "branch-a-to-soc",
+      "from_site": "branch-a",
+      "to_site": "soc",
+      "bandwidth_mbps": 40,
+      "latency_ms": 35,
+      "jitter_ms": 10,
+      "loss_rate": 0.015,
+      "queue_depth_packets": 128,
+      "queue_depth_bytes": 262144
+    }
+  ]
+}
+

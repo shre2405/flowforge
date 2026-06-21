@@ -1,0 +1,24 @@
+# ninja log v6
+131	5605	8037783039254530	CMakeFiles/flowforge_lib.dir/src/FlowPlanner.cpp.obj	2b50067241b85d17
+160	5721	8037783039547128	CMakeFiles/flowforge_lib.dir/src/RuleValidator.cpp.obj	6833c423620abfc6
+83	7882	8037772389857746	CMakeFiles/flowforge_lib.dir/src/Json.cpp.obj	db2c89b1f5f851e8
+77	3521	8037784240624983	CMakeFiles/flowforge_tests.dir/tests/test_flowforge.cpp.obj	41ee1061cf175761
+3835	4443	8037784278197214	libflowforge_lib.a	45e9f5c742a6150d
+170	5671	8037783039645871	CMakeFiles/flowforge_lib.dir/src/JsonReportWriter.cpp.obj	36ebd2f7ffe1db18
+68	3834	8037784240529370	CMakeFiles/flowforge_lib.dir/src/SimulationEngine.cpp.obj	b826822500639ea6
+179	6200	8037783039727952	CMakeFiles/flowforge.dir/src/main.cpp.obj	7827322f827845f0
+114	7599	8037783039081053	CMakeFiles/flowforge_lib.dir/src/ProfileLoader.cpp.obj	a03a7c2c99ee963c
+151	7537	8037783039461101	CMakeFiles/flowforge_lib.dir/src/MetricsCollector.cpp.obj	4e37604906f62308
+4483	5317	8037784284676542	flowforge_tests.exe	ba3b7e98dadbd574
+4444	5272	8037784284295761	flowforge.exe	e540ca19e1b0b241
+163	8115	8037795495279160	CMakeFiles/flowforge_lib.dir/src/JsonReportWriter.cpp.obj	36ebd2f7ffe1db18
+155	8131	8037795495232276	CMakeFiles/flowforge_lib.dir/src/RuleValidator.cpp.obj	6833c423620abfc6
+108	8308	8037795494757463	CMakeFiles/flowforge_lib.dir/src/FlowPlanner.cpp.obj	2b50067241b85d17
+172	8977	8037795495400015	CMakeFiles/flowforge.dir/src/main.cpp.obj	7827322f827845f0
+93	11994	8037795494615022	CMakeFiles/flowforge_lib.dir/src/ProfileLoader.cpp.obj	a03a7c2c99ee963c
+142	12072	8037795495100081	CMakeFiles/flowforge_lib.dir/src/MetricsCollector.cpp.obj	4e37604906f62308
+180	12280	8037795495476279	CMakeFiles/flowforge_tests.dir/tests/test_flowforge.cpp.obj	41ee1061cf175761
+125	13055	8037795494936169	CMakeFiles/flowforge_lib.dir/src/SimulationEngine.cpp.obj	b826822500639ea6
+13056	14327	8037795624248153	libflowforge_lib.a	45e9f5c742a6150d
+14327	15644	8037795636956621	flowforge.exe	e540ca19e1b0b241
+14358	15657	8037795637255505	flowforge_tests.exe	ba3b7e98dadbd574

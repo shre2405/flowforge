@@ -1,0 +1,32 @@
+{
+  "schema_version": "2.0",
+  "base_latency_ms": 5,
+  "jitter_ms": 0,
+  "packet_loss_rate": 0,
+  "bandwidth_mbps": 100,
+  "links": [
+    {
+      "id": "a-b",
+      "from_site": "a",
+      "to_site": "b",
+      "bandwidth_mbps": 100,
+      "latency_ms": 5,
+      "jitter_ms": 0,
+      "loss_rate": 0,
+      "queue_depth_packets": 32,
+      "queue_depth_bytes": 65536
+    },
+    {
+      "id": "b-a",
+      "from_site": "b",
+      "to_site": "a",
+      "bandwidth_mbps": 100,
+      "latency_ms": 5,
+      "jitter_ms": 0,
+      "loss_rate": 0,
+      "queue_depth_packets": 32,
+      "queue_depth_bytes": 65536
+    }
+  ]
+}
+

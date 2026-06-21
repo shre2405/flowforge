@@ -1,0 +1,143 @@
+{
+  "schema_version": "2.0",
+  "name": "enterprise-edge-validation-v2",
+  "deterministic": true,
+  "seed": 20260621,
+  "flows": [
+    {
+      "id": "dns-branch-a-recursive",
+      "type": "dns",
+      "protocol": "udp",
+      "client": "branch-a-client-01",
+      "server": "corp-dns-01",
+      "destination_port": 53,
+      "start_ms": 0,
+      "request_bytes": 96,
+      "response_bytes": 384,
+      "expected_latency_ms": 60,
+      "target_mbps": 0.001,
+      "max_loss_rate": 0.02,
+      "sla_class": "interactive",
+      "expected_policy": "allow",
+      "workload": {
+        "sessions": 4,
+        "transactions_per_session": 3,
+        "bursts": 2,
+        "connection_rate_per_sec": 20,
+        "requests_per_second": 8,
+        "server_think_time_ms": 3,
+        "request_payload": { "type": "fixed", "bytes": 96 },
+        "response_payload": { "type": "uniform", "min_bytes": 260, "max_bytes": 420 }
+      }
+    },
+    {
+      "id": "https-crm-session",
+      "type": "http",
+      "protocol": "tcp",
+      "client": "branch-a-client-01",
+      "server": "crm-web-01",
+      "destination_port": 443,
+      "start_ms": 20,
+      "request_bytes": 2400,
+      "response_bytes": 128000,
+      "expected_latency_ms": 150,
+      "target_mbps": 1.5,
+      "max_loss_rate": 0.03,
+      "sla_class": "interactive",
+      "expected_policy": "allow",
+      "workload": {
+        "sessions": 6,
+        "transactions_per_session": 4,
+        "bursts": 2,
+        "connection_rate_per_sec": 12,
+        "requests_per_second": 3,
+        "idle_gap_ms": 120,
+        "client_population": 12,
+        "server_think_time_ms": 20,
+        "request_payload": { "type": "uniform", "min_bytes": 900, "max_bytes": 3200 },
+        "response_payload": { "type": "uniform", "min_bytes": 24000, "max_bytes": 96000 }
+      },
+      "tcp": {
+        "retransmission_timeout_ms": 120,
+        "max_retransmits": 4,
+        "initial_cwnd_packets": 6,
+        "max_cwnd_packets": 64
+      }
+    },
+    {
+      "id": "syslog-udp-stream",
+      "type": "udp",
+      "protocol": "udp",
+      "client": "branch-fw-01",
+      "server": "siem-collector-01",
+      "destination_port": 514,
+      "start_ms": 50,
+      "payload_bytes": 640,
+      "expected_latency_ms": 90,
+      "target_mbps": 0.15,
+      "max_loss_rate": 0.05,
+      "sla_class": "telemetry",
+      "expected_policy": "allow",
+      "workload": {
+        "sessions": 2,
+        "transactions_per_session": 50,
+        "bursts": 2,
+        "requests_per_second": 40,
+        "bidirectional_byte_ratio": 0,
+        "request_payload": { "type": "uniform", "min_bytes": 350, "max_bytes": 900 }
+      }
+    },
+    {
+      "id": "backup-bulk-transfer",
+      "type": "bulk",
+      "protocol": "tcp",
+      "client": "branch-file-01",
+      "server": "dc-backup-01",
+      "destination_port": 443,
+      "start_ms": 100,
+      "payload_bytes": 262144,
+      "expected_latency_ms": 220,
+      "target_mbps": 12.0,
+      "max_loss_rate": 0.04,
+      "sla_class": "bulk",
+      "expected_policy": "allow",
+      "workload": {
+        "sessions": 4,
+        "transactions_per_session": 3,
+        "bursts": 2,
+        "connection_rate_per_sec": 4,
+        "requests_per_second": 1,
+        "idle_gap_ms": 200,
+        "request_payload": { "type": "uniform", "min_bytes": 180000, "max_bytes": 320000 }
+      },
+      "tcp": {
+        "retransmission_timeout_ms": 150,
+        "max_retransmits": 5,
+        "initial_cwnd_packets": 8,
+        "max_cwnd_packets": 128
+      }
+    },
+    {
+      "id": "blocked-admin-probe",
+      "type": "tcp",
+      "protocol": "tcp",
+      "client": "branch-a-client-01",
+      "server": "restricted-admin-01",
+      "destination_port": 22,
+      "start_ms": 150,
+      "payload_bytes": 2048,
+      "expected_latency_ms": 100,
+      "target_mbps": 0.01,
+      "max_loss_rate": 0.02,
+      "sla_class": "interactive",
+      "expected_policy": "deny",
+      "expected_ids_alert": true,
+      "workload": {
+        "sessions": 1,
+        "transactions_per_session": 1,
+        "request_payload": { "type": "fixed", "bytes": 2048 }
+      }
+    }
+  ]
+}
+

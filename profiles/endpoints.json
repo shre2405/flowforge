@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.0",
+  "endpoints": [
+    {
+      "id": "branch-a-client-01",
+      "ip": "10.12.10.25",
+      "role": "workstation",
+      "site": "branch-a",
+      "zone": "branch-user",
+      "allowed_ports": [53, 80, 443]
+    },
+    {
+      "id": "branch-fw-01",
+      "ip": "10.12.0.1",
+      "role": "firewall",
+      "site": "branch-a",
+      "zone": "branch-network",
+      "allowed_ports": [514, 6514]
+    },
+    {
+      "id": "branch-file-01",
+      "ip": "10.12.20.15",
+      "role": "file-server",
+      "site": "branch-a",
+      "zone": "branch-server",
+      "allowed_ports": [443]
+    },
+    {
+      "id": "corp-dns-01",
+      "ip": "10.1.1.53",
+      "role": "dns",
+      "site": "dc-1",
+      "zone": "core-services",
+      "allowed_ports": [53]
+    },
+    {
+      "id": "crm-web-01",
+      "ip": "10.1.20.40",
+      "role": "application",
+      "site": "dc-1",
+      "zone": "app-prod",
+      "allowed_ports": [443]
+    },
+    {
+      "id": "siem-collector-01",
+      "ip": "10.1.30.15",
+      "role": "siem",
+      "site": "soc",
+      "zone": "soc-ingest",
+      "allowed_ports": [514, 6514]
+    },
+    {
+      "id": "dc-backup-01",
+      "ip": "10.2.40.25",
+      "role": "backup",
+      "site": "dc-2",
+      "zone": "backup",
+      "allowed_ports": [443]
+    },
+    {
+      "id": "restricted-admin-01",
+      "ip": "10.1.99.10",
+      "role": "admin",
+      "site": "dc-1",
+      "zone": "restricted-admin",
+      "allowed_ports": [22]
+    }
+  ]
+}
+

@@ -1,0 +1,40 @@
+Start testing: Jun 21 17:12 Eastern Daylight Time
+----------------------------------------------------------
+1/2 Testing: flowforge_unit_tests
+1/2 Test: flowforge_unit_tests
+Command: "C:/Users/shrey/Documents/Codex/2026-06-21/build-a-c-17-project-called/build-debug/flowforge_tests.exe"
+Directory: C:/Users/shrey/Documents/Codex/2026-06-21/build-a-c-17-project-called/build-debug
+"flowforge_unit_tests" start time: Jun 21 17:12 Eastern Daylight Time
+Output:
+----------------------------------------------------------
+FlowForge v2 unit tests passed
+<end of output>
+Test time =   0.78 sec
+----------------------------------------------------------
+Test Passed.
+"flowforge_unit_tests" end time: Jun 21 17:12 Eastern Daylight Time
+"flowforge_unit_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: flowforge_cli_integration
+2/2 Test: flowforge_cli_integration
+Command: "C:/Users/shrey/Documents/Codex/2026-06-21/build-a-c-17-project-called/build-debug/flowforge.exe" "--traffic" "C:/Users/shrey/Documents/Codex/2026-06-21/build-a-c-17-project-called/tests/fixtures/traffic_profile.json" "--network" "C:/Users/shrey/Documents/Codex/2026-06-21/build-a-c-17-project-called/tests/fixtures/network_conditions.json" "--endpoints" "C:/Users/shrey/Documents/Codex/2026-06-21/build-a-c-17-project-called/tests/fixtures/endpoints.json" "--rules" "C:/Users/shrey/Documents/Codex/2026-06-21/build-a-c-17-project-called/tests/fixtures/rules.json" "--output" "C:/Users/shrey/Documents/Codex/2026-06-21/build-a-c-17-project-called/build-debug/cli_report.json"
+Directory: C:/Users/shrey/Documents/Codex/2026-06-21/build-a-c-17-project-called/build-debug
+"flowforge_cli_integration" start time: Jun 21 17:12 Eastern Daylight Time
+Output:
+----------------------------------------------------------
+FlowForge simulation complete
+Profile: cli-happy-path
+Flows: 1/1 completed
+Throughput: 0.455314 Mbps
+Violations: 0
+Report: C:/Users/shrey/Documents/Codex/2026-06-21/build-a-c-17-project-called/build-debug/cli_report.json
+<end of output>
+Test time =   0.58 sec
+----------------------------------------------------------
+Test Passed.
+"flowforge_cli_integration" end time: Jun 21 17:12 Eastern Daylight Time
+"flowforge_cli_integration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jun 21 17:12 Eastern Daylight Time

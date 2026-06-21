@@ -1,0 +1,29 @@
+{
+  "schema_version": "2.0",
+  "name": "cli-happy-path",
+  "deterministic": true,
+  "seed": 99,
+  "flows": [
+    {
+      "id": "cli-http",
+      "type": "http",
+      "protocol": "tcp",
+      "client": "client",
+      "server": "server",
+      "destination_port": 443,
+      "request_bytes": 600,
+      "response_bytes": 1200,
+      "target_mbps": 0,
+      "sla_class": "default",
+      "expected_policy": "allow",
+      "workload": {
+        "sessions": 1,
+        "transactions_per_session": 1,
+        "server_think_time_ms": 5,
+        "request_payload": { "type": "fixed", "bytes": 600 },
+        "response_payload": { "type": "fixed", "bytes": 1200 }
+      }
+    }
+  ]
+}
+

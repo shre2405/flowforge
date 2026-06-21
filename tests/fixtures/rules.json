@@ -1,0 +1,26 @@
+{
+  "schema_version": "2.0",
+  "allowed_protocol_ports": {
+    "tcp": [443]
+  },
+  "sla_classes": {
+    "default": {
+      "max_avg_latency_ms": 100,
+      "max_p95_latency_ms": 150,
+      "max_transaction_p95_ms": 500,
+      "max_network_loss_rate": 0.01,
+      "max_application_loss_rate": 0.01,
+      "min_goodput_mbps": 0
+    }
+  },
+  "zone_policies": [
+    {
+      "source_zone": "user",
+      "destination_zone": "app",
+      "protocol": "tcp",
+      "destination_port": 443,
+      "action": "allow",
+      "ids_alert": false
+    }
+  ]
+}
